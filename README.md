@@ -98,6 +98,7 @@ planning. MTTR down 40 percent on a client estate.
 ## Latest pull requests
 
 
+- [fix(kubeadmconfig): deduplicate trailing extraArgs and extraVolumes on upsert](https://github.com/dsx-ai-factory/nvke/pull/2730) on dsx-ai-factory/nvke
 
 ---
 
