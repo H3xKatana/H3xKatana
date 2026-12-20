@@ -98,6 +98,7 @@ planning. MTTR down 40 percent on a client estate.
 ## Latest pull requests
 
 
+- [kubectl get: return an error instead of panicking when --watch or --watch-only receives an empty file](https://github.com/kubernetes/kubernetes/pull/145200) on kubernetes/kubernetes
 
 ---
 
