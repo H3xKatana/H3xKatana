@@ -98,6 +98,7 @@ planning. MTTR down 40 percent on a client estate.
 ## Latest pull requests
 
 
+- [kubectl set env: return errors from --list instead of exiting 0](https://github.com/kubernetes/kubernetes/pull/145248) on kubernetes/kubernetes
 
 ---
 
