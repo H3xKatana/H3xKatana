@@ -98,6 +98,7 @@ planning. MTTR down 40 percent on a client estate.
 ## Latest pull requests
 
 
+- [TECH-03 · interface responsive, testée sur Chrome, Firefox et Edge](https://github.com/Moudjib16/Plateforme-de-gestion-du-materiels-labo-LITAN/pull/100) on Moudjib16/Plateforme-de-gestion-du-materiels-labo-LITAN
 
 ---
 
