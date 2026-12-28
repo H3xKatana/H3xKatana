@@ -98,6 +98,7 @@ planning. MTTR down 40 percent on a client estate.
 ## Latest pull requests
 
 
+- [fix(ci): pass the signer allowlist to first-party evidence ingest](https://github.com/NVIDIA/aicr/pull/4719) on NVIDIA/aicr
 
 ---
 
