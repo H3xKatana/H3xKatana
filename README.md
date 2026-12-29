@@ -98,6 +98,7 @@ planning. MTTR down 40 percent on a client estate.
 ## Latest pull requests
 
 
+- [fix(install): verify the checksum with sha256sum or shasum](https://github.com/NVIDIA/aicr/pull/4739) on NVIDIA/aicr
 - [perf(opaprocessor): share image signature lookups across namespaces](https://github.com/kubescape/kubescape/pull/7653) on kubescape/kubescape
 - [fix(ci): pass the signer allowlist to first-party evidence ingest](https://github.com/NVIDIA/aicr/pull/4719) on NVIDIA/aicr
 
